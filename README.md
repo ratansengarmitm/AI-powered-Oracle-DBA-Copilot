@@ -3,7 +3,7 @@ AI-powered Oracle DBA Copilot built with LangGraph, LangChain, Ollama, and Oracl
 
 Overview
 
-Oracle DBA AI Copilot allows database administrators to ask questions in plain English and receive diagnostic insights from Oracle databases.
+Oracle DBA AI Copilot allows database administrators to ask questions in plain English and receive diagnostic insights from Oracle databases
 
 Instead of manually running SQL queries, DBAs can interact with the assistant using commands such as:
 
