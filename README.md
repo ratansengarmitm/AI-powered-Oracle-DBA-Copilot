@@ -1,7 +1,7 @@
 ## AI-powered-Oracle-DBA-Copilot
 AI-powered Oracle DBA Copilot built with LangGraph, LangChain, Ollama, and Oracle Database. Perform database health checks, tablespace monitoring, Data Guard validation, FRA monitoring, and blocking session analysis using natural language queries.
 
-Overview
+Overvie
 
 Oracle DBA AI Copilot allows database administrators to ask questions in plain English and receive diagnostic insights from Oracle databases.
 
